@@ -1,0 +1,28 @@
+{
+  "stocks": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "folder": "NVDA",
+      "cik": "0001045810",
+      "status": "active",
+      "notes": "Test case for ingestion and the full pipeline."
+    },
+    {
+      "ticker": "BRK-B",
+      "name": "Berkshire Hathaway Inc.",
+      "folder": "BRK-B",
+      "cik": "0001067983",
+      "status": "active",
+      "notes": "Class B shares. EDGAR lists the same CIK for BRK-A and BRK-B."
+    },
+    {
+      "ticker": null,
+      "name": "Anthropic",
+      "folder": "ANTHROPIC",
+      "cik": null,
+      "status": "pending_cik",
+      "notes": "Recently listed. Ticker and CIK not yet confirmed. Set both here once confirmed from the S-1 or 424B prospectus. Ingestion skips it until cik is set. History is prospectus plus recent quarters only."
+    }
+  ]
+}
